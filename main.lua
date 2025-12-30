@@ -1,4 +1,3 @@
-
 local Env = getfenv()
 local Players_2 = game:GetService("Players")
 local LocalPlayer = Players_2.LocalPlayer
